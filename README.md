@@ -1,15 +1,14 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1000&color=00FF9C&center=true&vCenter=true&width=680&lines=INSTAGRAM+OUTREACH+INSTANTLY+%7C+PRODUCTION+ARCHITECTURE;Engineered+by+hamza-evolution+%7C+High-Speed+Automation" alt="Instagram-Outreach-Instantly" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7F52FF,100:00FF9C&height=170&section=header&text=INSTAGRAM-OUTREACH-INSTANTLY&fontColor=FFFFFF&fontSize=32&animation=twinkling&fontAlignY=40" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2200&pause=500&color=00FF9C&center=true&vCenter=true&width=700&lines=MODULE%3A+INSTAGRAM-OUTREACH-INSTANTLY+%5BACTIVE%5D;STACK%3A+PYTHON+%7C+ARCHITECT%3A+HAMZA-EVOLUTION;HIGH-SPEED+AUTONOMOUS+EXECUTION+PIPELINE" />
 </div>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Status-Production_Active-00FF9C?style=for-the-badge&labelColor=0D1117" /> <img src="https://img.shields.io/badge/Stack-Python-38BDF8?style=for-the-badge&labelColor=0D1117" /> <img src="https://img.shields.io/badge/Architect-hamza-evolution-7F52FF?style=for-the-badge&labelColor=0D1117" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF9C,100:0D1117&height=3" width="100%" />
 
-### `>_` System Overview
+### `>_` Module Overview
 Instantly like outreach campaign setup with follow-ups in Instagram
 
-### `>_` Repository Architecture
+### `>_` Live File Tree
 ```text
 Instagram-Outreach-Instantly/
 ├── .env.example
@@ -24,14 +23,19 @@ Instagram-Outreach-Instantly/
 ├── campaigns
 ├── check_thread.py
 ├── database.py
+├── google_drive_client.py
+├── instagram_client.py
+├── render.yaml
+├── send_bulk_from_csv.py
+├── send_single_dm.py
+├── templates
+├── test_campaign_manager.py
+├── test_csv.py
+├── track_outreach.py
+├── variable_substitution.py
 └── README.md
 ```
 
-### `>_` Quick Deployment
-```bash
-git clone https://github.com/hamza-evolution/Instagram-Outreach-Instantly.git
-cd Instagram-Outreach-Instantly
-```
-
----
-*Maintained by **[hamza-evolution](https://github.com/hamza-evolution)** • Autonomous Systems & Cloud Engineering*
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,50:00FF9C,100:0D1117&height=120&section=footer" width="100%" />
+</div>
