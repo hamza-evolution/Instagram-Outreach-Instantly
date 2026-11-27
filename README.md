@@ -1,17 +1,15 @@
 <div align="center">
-  <img src="./assets/node_hud.svg" width="100%" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1600&pause=300&color=00FF41&center=true&vCenter=true&width=780&lines=%3E_+EXECUTING+NODE+%3A%3A+INSTAGRAM-OUTREACH-INSTANTLY;%3E_+KERNEL+STACK+%3A%3A+PYTHON+ENCRYPTED+PIPELINE;%3E_+STATUS+%3A%3A+100%25+AUTONOMOUS+OPERATION" />
-  <img src="./assets/node_pulse.svg" width="100%" />
+  <img src="./assets/unique_hud.svg" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&color=38BDF8&center=true&vCenter=true&width=760&lines=NODE%3A+INSTAGRAM-OUTREACH-INSTANTLY+%5BZERO-DAY+CLOUD+MESH%5D;RUNTIME%3A+PYTHON+%7C+ZERO-LATENCY+VERIFIED" />
 </div>
 
-```diff
-+ [NODE TELEMETRY] :: INSTAGRAM-OUTREACH-INSTANTLY
-+ Architecture     :: Instantly like outreach campaign setup with follow-ups in Instagram
-+ Primary Kernel   :: PYTHON
-+ Root Operator    :: hamza-evolution
-! Security Status  :: HARDENED & VERIFIED
-```
+<div align="center">
+  <img src="https://img.shields.io/badge/THEME-ZERO-DAY_CLOUD_MESH-38BDF8?style=for-the-badge&labelColor=030712" /> <img src="https://img.shields.io/badge/STACK-PYTHON-818CF8?style=for-the-badge&labelColor=030712" />
+</div>
+
+### `>_` ARCHITECTURE SPEC
+> Instantly like outreach campaign setup with follow-ups in Instagram
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03070B,50:00FF41,100:00E5FF&height=115&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:030712,50:38BDF8,100:818CF8&height=110&section=footer" width="100%" />
 </div>
